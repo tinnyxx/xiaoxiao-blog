@@ -2,6 +2,11 @@
   "target": "https://xiaoxiaoptopfile.top/",
   "records": [
     {
+      "checkedAt": "2026-12-21T09:04:43.575Z",
+      "status": "failed",
+      "reason": "PageSpeed HTTP 429"
+    },
+    {
       "checkedAt": "2026-12-20T08:19:02.786Z",
       "status": "failed",
       "reason": "PageSpeed HTTP 429"
